@@ -1,0 +1,6 @@
+CustomerID,CustomerName,Email,City,Country
+501,Acme Corp,info@acme.com,Warsaw,Poland
+502,Beta Industries,contact@beta.com,Krakow,Poland
+503,Gamma LLC,hello@gamma.com,Gdansk,Poland
+504,Delta Systems,sales@delta.com,Wroclaw,Poland
+505,Epsilon Tech,support@epsilon.com,Poznan,Poland

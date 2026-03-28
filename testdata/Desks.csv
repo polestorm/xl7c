@@ -1,0 +1,5 @@
+DeskID,Location,Floor,HasWindow
+D101,North Wing,3,Yes
+D102,South Wing,3,No
+D103,East Wing,2,Yes
+D104,West Wing,2,Yes

@@ -1,0 +1,4 @@
+CustomerID,CustName,ContactEmail,Location
+C501,Acme Corp,info@acme.com,Warsaw
+C502,Beta Industries,contact@beta.com,Krakow
+C503,Gamma LLC,hello@gamma.com,Gdansk

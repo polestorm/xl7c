@@ -1,0 +1,5 @@
+EmpID,FullName,DeskID,DepartmentCode,HireDate
+E01,Jan Kowalski,D101,SALES,2020-03-15
+E02,Anna Nowak,D102,SALES,2021-06-01
+E03,Piotr Wisniewski,D103,IT,2019-11-20
+E04,Maria Lewandowska,D104,IT,2022-01-10

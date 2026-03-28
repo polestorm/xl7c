@@ -1,0 +1,8 @@
+order_id,customer_id,product,quantity,price
+101,1,Laptop,1,1200.00
+102,2,Mouse,2,25.00
+103,1,Keyboard,1,75.00
+104,3,Monitor,1,300.00
+105,2,Webcam,1,50.00
+106,1,Laptop Bag,1,40.00
+107,5,Headphones,1,150.00

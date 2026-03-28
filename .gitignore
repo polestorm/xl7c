@@ -1,0 +1,30 @@
+# Delphi compiler output
+*.exe
+*.dll
+*.dcu
+*.dcp
+*.bpl
+*.drc
+*.map
+*.dres
+*.cfg
+*.hpp
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.stat
+*Resource.rc
+
+# Delphi history/backups
+__history/
+__recovery/
+*.~*
+
+# Build output
+/bin/
+/dcu/
+
+# Test output
+/tests/output/

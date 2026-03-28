@@ -1,0 +1,7 @@
+OrderID,LineNumber,CustomerID,OrderDate,Status
+1001,1,501,2024-01-15,Shipped
+1001,2,501,2024-01-15,Shipped
+1002,1,502,2024-01-16,Pending
+1002,2,502,2024-01-16,Pending
+1002,3,502,2024-01-16,Shipped
+1003,1,503,2024-01-17,Delivered
